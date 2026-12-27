@@ -18,7 +18,7 @@ jobs:
 
       - name: Extract Project ZIP
         run: |
-          ZIP_FILE="Lunyx-Chess-AI-FIXED.zip"
+          ZIP_FILE="Lunyx-Chess-AI-.zip"
 
           if [ ! -f "$ZIP_FILE" ]; then
             echo "ERROR: ZIP file not found!"
